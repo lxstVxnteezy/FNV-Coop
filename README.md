@@ -1,2 +1,20 @@
-# FNV-Coop
-Кооператив для двух игроков в Fallout: New Vegas Extended Edition. Неофициальная модификация, based on New Vegas Co-op by Zyrcxies — https://github.com/Zyrcxies/NewVegasCoop. Готовая сборка и исходники в Releases.
+# FNV-Coop EE
+
+Экспериментальный кооператив для двух игроков в Fallout: New Vegas Extended Edition. Один лаунчер для хоста и гостя. Windows x64, игра x86.
+
+**[Скачать готовый комплект](https://github.com/lxstVxnteezy/FNV-Coop/releases/latest/download/FNV-Coop-EE-Ready.zip)** · [Все выпуски](https://github.com/lxstVxnteezy/FNV-Coop/releases) · [Исходники для сборки](https://github.com/lxstVxnteezy/FNV-Coop/releases/latest/download/FNV-Coop-EE-Source.zip)
+
+## Как играть вдвоём
+
+1. Установите на оба ПК одинаковую [Extended Edition](https://newvegasextendededition.github.io/install) и проверьте её запуск. Игра, DLC и EE в архив не входят.
+2. Закройте игру и MO2. Распакуйте **FNV-Coop-EE-Ready.zip** в отдельную папку, например `D:\CoopKit`. Запустите **FNV-Coop.exe**, укажите путь к существующей EE и выберите разные ники. Для кооператива создаются отдельные профили MO2.
+3. Подключитесь к одной сети ZeroTier. Хост выбирает «Новая кампания» → «Создать лобби» и отправляет приглашение другу лично. Гость выбирает «Присоединиться к другу» → «Войти по коду». Подробности и порядок сохранения есть в **PLAY-RU.txt**.
+4. Перед совместной игрой на обоих ПК откройте «Обновления» → «Проверить обновления». Лаунчер проверит подпись пакета. Для установки нового выпуска подтвердите перезапуск.
+
+Сохраняйте предыдущий совместный слот. Не публикуйте рабочую папку лаунчера, приглашения и игровые журналы.
+
+## Исходники и лицензия
+
+FNV-Coop — неофициальная модификация, based on New Vegas Co-op by Zyrcxies ([оригинальный проект](https://github.com/Zyrcxies/NewVegasCoop)). Изменены синхронизация, переподключение, сохранения и HUD. Добавлены лобби и лаунчер.
+
+В каждом выпуске **FNV-Coop-EE-Source.zip** содержит полный код модификации, инструкции по сборке и New Vegas Co-op License, на условиях которой он распространяется. Сторонние компоненты сохраняют свои лицензии, включая GPLv3 для Real Time Menus. Автоматические архивы GitHub «Source code» содержат только страницу этого репозитория.
